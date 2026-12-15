@@ -1,0 +1,30 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.Python
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# Local secrets & runtime databases
+backend/.secret_key
+backend/*.db
+backend/*.db-shm
+backend/*.db-wal
+.env
+.env.*
+
+# Large generated binary model artifacts (rebuilt by `python -m ml.pipeline`)
+ml/saved_models/*.pkl
+ml/saved_models/*.npy
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
