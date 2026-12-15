@@ -1,0 +1,4781 @@
+{
+ "dataset": "O*NET 31.1 Software Skills",
+ "source_url": "https://www.onetcenter.org/dl_files/database/db_31_1_csv/software_skills.csv",
+ "file": "onet_software_skills.csv",
+ "license": "CC BY 4.0",
+ "attribution": "Includes information from the O*NET 31.1 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 license. Modified by SkillGraph (mapped onto its skill taxonomy); USDOL/ETA has not approved, endorsed or tested these modifications.",
+ "rows": 31821,
+ "occupations": 923,
+ "examples_total": 8753,
+ "examples_mapped": 176,
+ "skills_covered": 110,
+ "skills": {
+  ".NET": {
+   "examples": [
+    "Microsoft .NET Framework",
+    "Microsoft ASP.NET",
+    "Microsoft ASP.NET Core MVC",
+    "Microsoft Visual C# .NET"
+   ],
+   "occupations": 41,
+   "hot_share": 0.854,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists",
+    "Data Warehousing Specialists",
+    "Database Administrators"
+   ]
+  },
+  "AWS": {
+   "examples": [
+    "Amazon Elastic Compute Cloud EC2",
+    "Amazon Web Services AWS CloudFormation",
+    "Amazon Web Services AWS SageMaker",
+    "Amazon Web Services AWS software"
+   ],
+   "occupations": 53,
+   "hot_share": 1.0,
+   "in_demand_occupations": 7,
+   "top_occupations": [
+    "Digital Forensics Analysts",
+    "Geographic Information Systems Technologists and Technicians",
+    "Penetration Testers",
+    "Blockchain Engineers",
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts"
+   ]
+  },
+  "Agile & Scrum": {
+   "examples": [
+    "Atlassian JIRA"
+   ],
+   "occupations": 53,
+   "hot_share": 1.0,
+   "in_demand_occupations": 11,
+   "top_occupations": [
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists",
+    "Information Technology Project Managers",
+    "Software Developers",
+    "Software Quality Assurance Analysts and Testers",
+    "Web Developers",
+    "Web and Digital Interface Designers"
+   ]
+  },
+  "Amazon SageMaker": {
+   "examples": [
+    "Amazon Web Services AWS SageMaker"
+   ],
+   "occupations": 2,
+   "hot_share": 0.0,
+   "in_demand_occupations": 1,
+   "top_occupations": [
+    "Computer and Information Research Scientists",
+    "Data Scientists"
+   ]
+  },
+  "Angular": {
+   "examples": [
+    "Google Angular"
+   ],
+   "occupations": 19,
+   "hot_share": 1.0,
+   "in_demand_occupations": 3,
+   "top_occupations": [
+    "Software Developers",
+    "Web Developers",
+    "Web and Digital Interface Designers",
+    "Blockchain Engineers",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects"
+   ]
+  },
+  "Ansible": {
+   "examples": [
+    "Ansible software"
+   ],
+   "occupations": 29,
+   "hot_share": 1.0,
+   "in_demand_occupations": 4,
+   "top_occupations": [
+    "Computer Network Architects",
+    "Computer Systems Engineers/Architects",
+    "Network and Computer Systems Administrators",
+    "Blockchain Engineers",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer User Support Specialists",
+    "Computer and Information Research Scientists"
+   ]
+  },
+  "Apache Airflow": {
+   "examples": [
+    "Apache Airflow"
+   ],
+   "occupations": 6,
+   "hot_share": 1.0,
+   "in_demand_occupations": 2,
+   "top_occupations": [
+    "Computer and Information Research Scientists",
+    "Database Administrators",
+    "Computer Systems Engineers/Architects",
+    "Data Scientists",
+    "Database Architects",
+    "Software Developers"
+   ]
+  },
+  "Apache Kafka": {
+   "examples": [
+    "Apache Kafka"
+   ],
+   "occupations": 27,
+   "hot_share": 1.0,
+   "in_demand_occupations": 4,
+   "top_occupations": [
+    "Database Administrators",
+    "Software Developers",
+    "Web Developers",
+    "Blockchain Engineers",
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts"
+   ]
+  },
+  "Apache Pig": {
+   "examples": [
+    "Apache Pig"
+   ],
+   "occupations": 33,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists",
+    "Computer and Information Research Scientists",
+    "Data Scientists"
+   ]
+  },
+  "Apache Spark": {
+   "examples": [
+    "Apache Spark",
+    "PySpark"
+   ],
+   "occupations": 23,
+   "hot_share": 1.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer and Information Research Scientists",
+    "Data Scientists",
+    "Data Warehousing Specialists"
+   ]
+  },
+  "Automated Testing": {
+   "examples": [
+    "Integration testing software",
+    "JUnit",
+    "Jest",
+    "Selenium",
+    "Test automation software",
+    "Unit testing software"
+   ],
+   "occupations": 27,
+   "hot_share": 0.778,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists",
+    "Database Administrators",
+    "Database Architects",
+    "Information Security Analysts",
+    "Information Technology Project Managers"
+   ]
+  },
+  "Azure": {
+   "examples": [
+    "Microsoft Azure software"
+   ],
+   "occupations": 48,
+   "hot_share": 1.0,
+   "in_demand_occupations": 25,
+   "top_occupations": [
+    "Blockchain Engineers",
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists",
+    "Computer and Information Research Scientists",
+    "Data Scientists"
+   ]
+  },
+  "Bash": {
+   "examples": [
+    "Bash",
+    "DOS shell script",
+    "Shell script",
+    "UNIX Shell"
+   ],
+   "occupations": 50,
+   "hot_share": 1.0,
+   "in_demand_occupations": 8,
+   "top_occupations": [
+    "Computer Network Architects",
+    "Computer Systems Engineers/Architects",
+    "Computer and Information Research Scientists",
+    "Information Security Engineers",
+    "Network and Computer Systems Administrators",
+    "Penetration Testers",
+    "Biostatisticians",
+    "Business Intelligence Analysts"
+   ]
+  },
+  "BigQuery": {
+   "examples": [
+    "BigQuery"
+   ],
+   "occupations": 1,
+   "hot_share": 1.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Data Scientists"
+   ]
+  },
+  "Business Intelligence": {
+   "examples": [
+    "Bing for Power BI",
+    "Business intelligence software",
+    "Business intelligence system software",
+    "IBM Cognos Business Intelligence",
+    "Microsoft Business Intelligence BI",
+    "Microsoft Power BI",
+    "Oracle Business Intelligence Discoverer",
+    "Oracle Business Intelligence Publisher",
+    "Oracle Business Intelligence Suite",
+    "SAP Business Intelligence"
+   ],
+   "occupations": 31,
+   "hot_share": 0.613,
+   "in_demand_occupations": 13,
+   "top_occupations": [
+    "Actuaries",
+    "Business Intelligence Analysts",
+    "Data Warehousing Specialists",
+    "Database Administrators",
+    "Database Architects",
+    "Health Informatics Specialists",
+    "Operations Research Analysts",
+    "Computer and Information Research Scientists"
+   ]
+  },
+  "C#": {
+   "examples": [
+    "C#"
+   ],
+   "occupations": 55,
+   "hot_share": 1.0,
+   "in_demand_occupations": 8,
+   "top_occupations": [
+    "Computer Programmers",
+    "Mathematicians",
+    "Penetration Testers",
+    "Software Developers",
+    "Software Quality Assurance Analysts and Testers",
+    "Video Game Designers",
+    "Web Developers",
+    "Biostatisticians"
+   ]
+  },
+  "C++": {
+   "examples": [
+    "C++"
+   ],
+   "occupations": 110,
+   "hot_share": 1.0,
+   "in_demand_occupations": 24,
+   "top_occupations": [
+    "Computer Programmers",
+    "Computer Systems Engineers/Architects",
+    "Computer and Information Research Scientists",
+    "Data Scientists",
+    "Mathematicians",
+    "Penetration Testers",
+    "Software Developers",
+    "Software Quality Assurance Analysts and Testers"
+   ]
+  },
+  "CI/CD": {
+   "examples": [
+    "Continuous integration software"
+   ],
+   "occupations": 1,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Information Technology Project Managers"
+   ]
+  },
+  "Cassandra": {
+   "examples": [
+    "Apache Cassandra"
+   ],
+   "occupations": 29,
+   "hot_share": 1.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists",
+    "Computer and Information Research Scientists",
+    "Data Scientists"
+   ]
+  },
+  "Computer Vision": {
+   "examples": [
+    "Digital image processing software",
+    "Image processing software",
+    "Image processing systems",
+    "Medical image processing software"
+   ],
+   "occupations": 9,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Aerospace Engineers",
+    "Agricultural Inspectors",
+    "Cartographers and Photogrammetrists",
+    "Magnetic Resonance Imaging Technologists",
+    "Photonics Technicians",
+    "Radiation Therapists",
+    "Radiologists",
+    "Remote Sensing Scientists and Technologists"
+   ]
+  },
+  "Data Analysis": {
+   "examples": [
+    "Anadigm Designer2 EDA",
+    "Data analysis software",
+    "En route descent advisor EDA"
+   ],
+   "occupations": 7,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Software Developers",
+    "Software Quality Assurance Analysts and Testers",
+    "Air Traffic Controllers",
+    "Compliance Managers",
+    "Electrical and Electronic Engineering Technologists and Technicians",
+    "Inspectors, Testers, Sorters, Samplers, and Weighers",
+    "Market Research Analysts and Marketing Specialists"
+   ]
+  },
+  "Data Governance": {
+   "examples": [
+    "Oracle Master Data Management MDM Suite",
+    "SAP Master Data Management MDM"
+   ],
+   "occupations": 1,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Computer Systems Analysts"
+   ]
+  },
+  "Data Modeling": {
+   "examples": [
+    "Data modeling software"
+   ],
+   "occupations": 3,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Business Intelligence Analysts",
+    "Database Administrators",
+    "Database Architects"
+   ]
+  },
+  "Data Quality": {
+   "examples": [
+    "Data validation software"
+   ],
+   "occupations": 2,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Database Administrators",
+    "Database Architects"
+   ]
+  },
+  "Data Visualization": {
+   "examples": [
+    "Data visualization software"
+   ],
+   "occupations": 22,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Bioinformatics Technicians",
+    "Biostatisticians",
+    "Computer and Information Research Scientists",
+    "Mathematicians",
+    "Advertising and Promotions Managers",
+    "Anthropologists and Archeologists",
+    "Art Directors",
+    "Biofuels Processing Technicians"
+   ]
+  },
+  "Data Warehousing": {
+   "examples": [
+    "Data warehouse software",
+    "Data warehousing software"
+   ],
+   "occupations": 3,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Business Intelligence Analysts",
+    "Advertising and Promotions Managers",
+    "Secretaries and Administrative Assistants, Except Legal, Medical, and Executive"
+   ]
+  },
+  "Deep Learning": {
+   "examples": [
+    "Neural network modeling software"
+   ],
+   "occupations": 5,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Bioengineers and Biomedical Engineers",
+    "Environmental Engineering Technologists and Technicians",
+    "Financial Risk Specialists",
+    "Financial and Investment Analysts",
+    "Industrial Engineers"
+   ]
+  },
+  "Django": {
+   "examples": [
+    "Django"
+   ],
+   "occupations": 21,
+   "hot_share": 1.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists",
+    "Computer and Information Research Scientists",
+    "Database Administrators"
+   ]
+  },
+  "Docker": {
+   "examples": [
+    "Docker"
+   ],
+   "occupations": 28,
+   "hot_share": 1.0,
+   "in_demand_occupations": 7,
+   "top_occupations": [
+    "Blockchain Engineers",
+    "Computer Systems Engineers/Architects",
+    "Computer and Information Research Scientists",
+    "Software Developers",
+    "Web Developers",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts"
+   ]
+  },
+  "DynamoDB": {
+   "examples": [
+    "Amazon DynamoDB"
+   ],
+   "occupations": 20,
+   "hot_share": 1.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer and Information Research Scientists",
+    "Data Warehousing Specialists",
+    "Database Administrators"
+   ]
+  },
+  "ETL/ELT": {
+   "examples": [
+    "Amazon Data Pipeline"
+   ],
+   "occupations": 2,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Database Administrators",
+    "Software Quality Assurance Analysts and Testers"
+   ]
+  },
+  "Elasticsearch": {
+   "examples": [
+    "Elasticsearch"
+   ],
+   "occupations": 25,
+   "hot_share": 1.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists",
+    "Computer and Information Research Scientists",
+    "Data Scientists"
+   ]
+  },
+  "Excel": {
+   "examples": [
+    "Microsoft Excel"
+   ],
+   "occupations": 859,
+   "hot_share": 1.0,
+   "in_demand_occupations": 337,
+   "top_occupations": [
+    "Actuaries",
+    "Biostatisticians",
+    "Business Intelligence Analysts",
+    "Clinical Data Managers",
+    "Computer Network Architects",
+    "Computer Network Support Specialists",
+    "Computer Programmers",
+    "Computer Systems Analysts"
+   ]
+  },
+  "Flask": {
+   "examples": [
+    "Flask"
+   ],
+   "occupations": 1,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Data Scientists"
+   ]
+  },
+  "GCP": {
+   "examples": [
+    "Google Cloud software"
+   ],
+   "occupations": 8,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Computer Systems Engineers/Architects",
+    "Data Scientists",
+    "Information Security Engineers",
+    "Penetration Testers",
+    "Software Developers",
+    "Web Developers",
+    "Intelligence Analysts",
+    "Sales Engineers"
+   ]
+  },
+  "Git": {
+   "examples": [
+    "Atlassian Bitbucket",
+    "Git",
+    "GitHub",
+    "GitLab",
+    "Version control software"
+   ],
+   "occupations": 54,
+   "hot_share": 0.963,
+   "in_demand_occupations": 8,
+   "top_occupations": [
+    "Blockchain Engineers",
+    "Computer Programmers",
+    "Computer and Information Research Scientists",
+    "Data Scientists",
+    "Database Administrators",
+    "Bioinformatics Technicians",
+    "Biostatisticians",
+    "Business Intelligence Analysts"
+   ]
+  },
+  "Go": {
+   "examples": [
+    "Go"
+   ],
+   "occupations": 28,
+   "hot_share": 1.0,
+   "in_demand_occupations": 6,
+   "top_occupations": [
+    "Blockchain Engineers",
+    "Computer and Information Research Scientists",
+    "Penetration Testers",
+    "Software Developers",
+    "Web Developers",
+    "Business Intelligence Analysts",
+    "Clinical Data Managers",
+    "Computer Network Architects"
+   ]
+  },
+  "Google Analytics": {
+   "examples": [
+    "Google Analytics"
+   ],
+   "occupations": 40,
+   "hot_share": 1.0,
+   "in_demand_occupations": 5,
+   "top_occupations": [
+    "Web Administrators",
+    "Business Intelligence Analysts",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer and Information Research Scientists",
+    "Database Administrators",
+    "Database Architects"
+   ]
+  },
+  "Gradient Boosting": {
+   "examples": [
+    "XGBoost"
+   ],
+   "occupations": 1,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Data Scientists"
+   ]
+  },
+  "GraphQL": {
+   "examples": [
+    "GraphQL"
+   ],
+   "occupations": 3,
+   "hot_share": 1.0,
+   "in_demand_occupations": 1,
+   "top_occupations": [
+    "Web Developers",
+    "Computer Systems Engineers/Architects",
+    "Software Developers"
+   ]
+  },
+  "HTML/CSS": {
+   "examples": [
+    "Cascading style sheets CSS",
+    "Dynamic hypertext markup language DHTML",
+    "Hypertext markup language HTML",
+    "Syntactically awesome style sheets SASS"
+   ],
+   "occupations": 79,
+   "hot_share": 0.937,
+   "in_demand_occupations": 8,
+   "top_occupations": [
+    "Computer Programmers",
+    "Software Developers",
+    "Web Administrators",
+    "Web Developers",
+    "Web and Digital Interface Designers",
+    "Bioinformatics Technicians",
+    "Computer Network Architects",
+    "Computer Systems Analysts"
+   ]
+  },
+  "Hadoop": {
+   "examples": [
+    "Apache Hadoop"
+   ],
+   "occupations": 41,
+   "hot_share": 1.0,
+   "in_demand_occupations": 1,
+   "top_occupations": [
+    "Database Administrators",
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists",
+    "Computer and Information Research Scientists"
+   ]
+  },
+  "Hive": {
+   "examples": [
+    "Apache Hive"
+   ],
+   "occupations": 31,
+   "hot_share": 1.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists",
+    "Computer and Information Research Scientists",
+    "Data Scientists"
+   ]
+  },
+  "Hugging Face": {
+   "examples": [
+    "Hugging Face"
+   ],
+   "occupations": 1,
+   "hot_share": 0.0,
+   "in_demand_occupations": 1,
+   "top_occupations": [
+    "Computer and Information Research Scientists"
+   ]
+  },
+  "IAM": {
+   "examples": [
+    "Active directory software",
+    "Microsoft Active Directory",
+    "Single sign-on SSO"
+   ],
+   "occupations": 15,
+   "hot_share": 0.667,
+   "in_demand_occupations": 4,
+   "top_occupations": [
+    "Computer Network Support Specialists",
+    "Computer Systems Engineers/Architects",
+    "Penetration Testers",
+    "Computer Network Architects",
+    "Digital Forensics Analysts",
+    "Software Developers",
+    "Web Administrators",
+    "Computer Systems Analysts"
+   ]
+  },
+  "Informatica/SSIS": {
+   "examples": [
+    "Informatica software",
+    "Microsoft SQL Server Integration Services SSIS"
+   ],
+   "occupations": 19,
+   "hot_share": 1.0,
+   "in_demand_occupations": 1,
+   "top_occupations": [
+    "Database Administrators",
+    "Business Intelligence Analysts",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists",
+    "Data Warehousing Specialists",
+    "Database Architects"
+   ]
+  },
+  "Java": {
+   "examples": [
+    "Oracle Java"
+   ],
+   "occupations": 99,
+   "hot_share": 1.0,
+   "in_demand_occupations": 14,
+   "top_occupations": [
+    "Blockchain Engineers",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Engineers/Architects",
+    "Computer and Information Research Scientists",
+    "Database Administrators",
+    "Information Security Engineers",
+    "Penetration Testers"
+   ]
+  },
+  "JavaScript": {
+   "examples": [
+    "Ext JS",
+    "JavaScript",
+    "MTI Systems Costimator JS"
+   ],
+   "occupations": 87,
+   "hot_share": 0.793,
+   "in_demand_occupations": 6,
+   "top_occupations": [
+    "Blockchain Engineers",
+    "Computer and Information Research Scientists",
+    "Penetration Testers",
+    "Web Administrators",
+    "Biostatisticians",
+    "Data Scientists",
+    "Digital Forensics Analysts",
+    "Health Informatics Specialists"
+   ]
+  },
+  "Jenkins": {
+   "examples": [
+    "Jenkins CI"
+   ],
+   "occupations": 14,
+   "hot_share": 1.0,
+   "in_demand_occupations": 6,
+   "top_occupations": [
+    "Computer Systems Engineers/Architects",
+    "Computer and Information Research Scientists",
+    "Software Developers",
+    "Software Quality Assurance Analysts and Testers",
+    "Web Developers",
+    "Bioinformatics Technicians",
+    "Blockchain Engineers",
+    "Data Scientists"
+   ]
+  },
+  "Jupyter": {
+   "examples": [
+    "Jupyter software"
+   ],
+   "occupations": 1,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Data Scientists"
+   ]
+  },
+  "Keras": {
+   "examples": [
+    "Keras"
+   ],
+   "occupations": 1,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Data Scientists"
+   ]
+  },
+  "Kotlin": {
+   "examples": [
+    "Kotlin"
+   ],
+   "occupations": 2,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Blockchain Engineers",
+    "Software Developers"
+   ]
+  },
+  "Kubeflow": {
+   "examples": [
+    "Kubeflow"
+   ],
+   "occupations": 1,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Data Scientists"
+   ]
+  },
+  "Kubernetes": {
+   "examples": [
+    "Kubernetes",
+    "Red Hat OpenShift"
+   ],
+   "occupations": 24,
+   "hot_share": 1.0,
+   "in_demand_occupations": 8,
+   "top_occupations": [
+    "Blockchain Engineers",
+    "Computer Systems Engineers/Architects",
+    "Computer and Information Research Scientists",
+    "Database Administrators",
+    "Information Security Engineers",
+    "Software Developers",
+    "Web Developers",
+    "Computer Network Architects"
+   ]
+  },
+  "LLM APIs": {
+   "examples": [
+    "OpenAI ChatGPT"
+   ],
+   "occupations": 6,
+   "hot_share": 1.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer and Information Research Scientists",
+    "Data Scientists",
+    "Software Developers",
+    "Computer Science Teachers, Postsecondary"
+   ]
+  },
+  "LangChain": {
+   "examples": [
+    "LangChain"
+   ],
+   "occupations": 1,
+   "hot_share": 1.0,
+   "in_demand_occupations": 1,
+   "top_occupations": [
+    "Computer and Information Research Scientists"
+   ]
+  },
+  "Linux": {
+   "examples": [
+    "Linux",
+    "Red Hat Enterprise Linux",
+    "UNIX",
+    "Ubuntu"
+   ],
+   "occupations": 132,
+   "hot_share": 1.0,
+   "in_demand_occupations": 22,
+   "top_occupations": [
+    "Computer Network Architects",
+    "Computer Network Support Specialists",
+    "Computer Programmers",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists",
+    "Computer and Information Research Scientists",
+    "Database Administrators",
+    "Digital Forensics Analysts"
+   ]
+  },
+  "Looker": {
+   "examples": [
+    "Google Looker Analytics"
+   ],
+   "occupations": 6,
+   "hot_share": 1.0,
+   "in_demand_occupations": 1,
+   "top_occupations": [
+    "Business Intelligence Analysts",
+    "Data Scientists",
+    "Software Developers",
+    "Search Marketing Strategists",
+    "Market Research Analysts and Marketing Specialists",
+    "Marketing Managers"
+   ]
+  },
+  "MATLAB": {
+   "examples": [
+    "The MathWorks MATLAB"
+   ],
+   "occupations": 111,
+   "hot_share": 1.0,
+   "in_demand_occupations": 22,
+   "top_occupations": [
+    "Mathematicians",
+    "Bioinformatics Technicians",
+    "Biostatisticians",
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects"
+   ]
+  },
+  "MLflow": {
+   "examples": [
+    "Mlflow"
+   ],
+   "occupations": 1,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Data Scientists"
+   ]
+  },
+  "Mobile Development": {
+   "examples": [
+    "Apple iOS",
+    "Google Android",
+    "React Native"
+   ],
+   "occupations": 25,
+   "hot_share": 1.0,
+   "in_demand_occupations": 2,
+   "top_occupations": [
+    "Computer User Support Specialists",
+    "Computer Network Architects",
+    "Digital Forensics Analysts",
+    "Geographic Information Systems Technologists and Technicians",
+    "Information Security Engineers",
+    "Penetration Testers",
+    "Software Developers",
+    "Software Quality Assurance Analysts and Testers"
+   ]
+  },
+  "MongoDB": {
+   "examples": [
+    "MongoDB"
+   ],
+   "occupations": 27,
+   "hot_share": 1.0,
+   "in_demand_occupations": 1,
+   "top_occupations": [
+    "Web Developers",
+    "Blockchain Engineers",
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists"
+   ]
+  },
+  "MySQL": {
+   "examples": [
+    "MariaDB",
+    "MySQL"
+   ],
+   "occupations": 50,
+   "hot_share": 0.96,
+   "in_demand_occupations": 1,
+   "top_occupations": [
+    "Web Developers",
+    "Bioinformatics Technicians",
+    "Biostatisticians",
+    "Blockchain Engineers",
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Network Support Specialists",
+    "Computer Programmers"
+   ]
+  },
+  "NLP": {
+   "examples": [
+    "Text mining software"
+   ],
+   "occupations": 2,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Historians",
+    "Intelligence Analysts"
+   ]
+  },
+  "Network Security": {
+   "examples": [
+    "Network security auditing software"
+   ],
+   "occupations": 1,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Information Security Analysts"
+   ]
+  },
+  "NoSQL": {
+   "examples": [
+    "NoSQL"
+   ],
+   "occupations": 30,
+   "hot_share": 1.0,
+   "in_demand_occupations": 3,
+   "top_occupations": [
+    "Database Administrators",
+    "Software Developers",
+    "Web Developers",
+    "Blockchain Engineers",
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts"
+   ]
+  },
+  "Node.js": {
+   "examples": [
+    "Node.js"
+   ],
+   "occupations": 24,
+   "hot_share": 1.0,
+   "in_demand_occupations": 3,
+   "top_occupations": [
+    "Blockchain Engineers",
+    "Software Developers",
+    "Web Developers",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists"
+   ]
+  },
+  "NumPy": {
+   "examples": [
+    "NumPy"
+   ],
+   "occupations": 1,
+   "hot_share": 0.0,
+   "in_demand_occupations": 1,
+   "top_occupations": [
+    "Data Scientists"
+   ]
+  },
+  "Observability": {
+   "examples": [
+    "Grafana Labs Grafana Cloud",
+    "Prometheus"
+   ],
+   "occupations": 5,
+   "hot_share": 1.0,
+   "in_demand_occupations": 1,
+   "top_occupations": [
+    "Computer and Information Research Scientists",
+    "Blockchain Engineers",
+    "Computer Systems Engineers/Architects",
+    "Software Developers",
+    "Validation Engineers"
+   ]
+  },
+  "Oracle Database": {
+   "examples": [
+    "Oracle Database"
+   ],
+   "occupations": 87,
+   "hot_share": 1.0,
+   "in_demand_occupations": 1,
+   "top_occupations": [
+    "Database Administrators",
+    "Actuaries",
+    "Bioinformatics Technicians",
+    "Biostatisticians",
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts"
+   ]
+  },
+  "PHP": {
+   "examples": [
+    "Hypertext preprocessor PHP",
+    "PHP"
+   ],
+   "occupations": 54,
+   "hot_share": 0.87,
+   "in_demand_occupations": 2,
+   "top_occupations": [
+    "Web Administrators",
+    "Web Developers",
+    "Biostatisticians",
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects"
+   ]
+  },
+  "Pandas": {
+   "examples": [
+    "pandas"
+   ],
+   "occupations": 2,
+   "hot_share": 0.0,
+   "in_demand_occupations": 2,
+   "top_occupations": [
+    "Computer and Information Research Scientists",
+    "Data Scientists"
+   ]
+  },
+  "Penetration Testing": {
+   "examples": [
+    "Penetration testing software"
+   ],
+   "occupations": 2,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Computer Network Architects",
+    "Information Security Analysts"
+   ]
+  },
+  "Perl": {
+   "examples": [
+    "Perl"
+   ],
+   "occupations": 66,
+   "hot_share": 1.0,
+   "in_demand_occupations": 2,
+   "top_occupations": [
+    "Bioinformatics Technicians",
+    "Biostatisticians",
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Network Support Specialists",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects"
+   ]
+  },
+  "PostgreSQL": {
+   "examples": [
+    "PostgreSQL"
+   ],
+   "occupations": 31,
+   "hot_share": 1.0,
+   "in_demand_occupations": 4,
+   "top_occupations": [
+    "Blockchain Engineers",
+    "Database Administrators",
+    "Software Developers",
+    "Web Developers",
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts"
+   ]
+  },
+  "Puppet/Chef": {
+   "examples": [
+    "Chef",
+    "Puppet"
+   ],
+   "occupations": 28,
+   "hot_share": 1.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists",
+    "Computer and Information Research Scientists",
+    "Database Administrators",
+    "Database Architects"
+   ]
+  },
+  "PyTorch": {
+   "examples": [
+    "PyTorch"
+   ],
+   "occupations": 4,
+   "hot_share": 1.0,
+   "in_demand_occupations": 2,
+   "top_occupations": [
+    "Computer and Information Research Scientists",
+    "Data Scientists",
+    "Software Developers",
+    "Financial Risk Specialists"
+   ]
+  },
+  "Python": {
+   "examples": [
+    "Python"
+   ],
+   "occupations": 132,
+   "hot_share": 1.0,
+   "in_demand_occupations": 69,
+   "top_occupations": [
+    "Actuaries",
+    "Biostatisticians",
+    "Blockchain Engineers",
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects"
+   ]
+  },
+  "Qlik": {
+   "examples": [
+    "Qlik Tech QlikView",
+    "Qlik software"
+   ],
+   "occupations": 49,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Actuaries",
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists",
+    "Computer and Information Research Scientists"
+   ]
+  },
+  "R": {
+   "examples": [
+    "R"
+   ],
+   "occupations": 102,
+   "hot_share": 1.0,
+   "in_demand_occupations": 18,
+   "top_occupations": [
+    "Actuaries",
+    "Biostatisticians",
+    "Business Intelligence Analysts",
+    "Computer Programmers",
+    "Computer and Information Research Scientists",
+    "Data Scientists",
+    "Statisticians",
+    "Bioinformatics Technicians"
+   ]
+  },
+  "REST APIs": {
+   "examples": [
+    "RESTful API"
+   ],
+   "occupations": 11,
+   "hot_share": 0.0,
+   "in_demand_occupations": 4,
+   "top_occupations": [
+    "Blockchain Engineers",
+    "Software Developers",
+    "Software Quality Assurance Analysts and Testers",
+    "Web Developers",
+    "Data Scientists",
+    "Geographic Information Systems Technologists and Technicians",
+    "Information Security Engineers",
+    "Penetration Testers"
+   ]
+  },
+  "React": {
+   "examples": [
+    "React",
+    "React Redux"
+   ],
+   "occupations": 16,
+   "hot_share": 1.0,
+   "in_demand_occupations": 4,
+   "top_occupations": [
+    "Blockchain Engineers",
+    "Software Developers",
+    "Web Developers",
+    "Web and Digital Interface Designers",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Database Architects"
+   ]
+  },
+  "Redis": {
+   "examples": [
+    "Redis"
+   ],
+   "occupations": 4,
+   "hot_share": 1.0,
+   "in_demand_occupations": 1,
+   "top_occupations": [
+    "Web Developers",
+    "Computer Systems Engineers/Architects",
+    "Computer and Information Research Scientists",
+    "Software Developers"
+   ]
+  },
+  "Redshift": {
+   "examples": [
+    "Amazon Redshift"
+   ],
+   "occupations": 27,
+   "hot_share": 1.0,
+   "in_demand_occupations": 1,
+   "top_occupations": [
+    "Database Administrators",
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists",
+    "Computer and Information Research Scientists"
+   ]
+  },
+  "Redux": {
+   "examples": [
+    "React Redux"
+   ],
+   "occupations": 2,
+   "hot_share": 0.0,
+   "in_demand_occupations": 1,
+   "top_occupations": [
+    "Web Developers",
+    "Software Developers"
+   ]
+  },
+  "Ruby": {
+   "examples": [
+    "Ruby",
+    "Ruby on Rails"
+   ],
+   "occupations": 36,
+   "hot_share": 0.917,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Bioinformatics Technicians",
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Network Support Specialists",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists"
+   ]
+  },
+  "SAS": {
+   "examples": [
+    "Digital analysis tests and statistics DATAS for SAS",
+    "SAS",
+    "SAS Enterprise Miner"
+   ],
+   "occupations": 119,
+   "hot_share": 0.992,
+   "in_demand_occupations": 10,
+   "top_occupations": [
+    "Actuaries",
+    "Biostatisticians",
+    "Computer Programmers",
+    "Data Scientists",
+    "Health Informatics Specialists",
+    "Statisticians",
+    "Bioinformatics Technicians",
+    "Business Intelligence Analysts"
+   ]
+  },
+  "SIEM": {
+   "examples": [
+    "IBM QRadar SIEM",
+    "Splunk Enterprise"
+   ],
+   "occupations": 40,
+   "hot_share": 0.9,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Blockchain Engineers",
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Network Support Specialists",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists"
+   ]
+  },
+  "SPSS": {
+   "examples": [
+    "IBM SPSS Statistics"
+   ],
+   "occupations": 92,
+   "hot_share": 1.0,
+   "in_demand_occupations": 4,
+   "top_occupations": [
+    "Biostatisticians",
+    "Statisticians",
+    "Actuaries",
+    "Bioinformatics Technicians",
+    "Business Intelligence Analysts",
+    "Clinical Data Managers",
+    "Computer Programmers",
+    "Computer Systems Analysts"
+   ]
+  },
+  "SQL": {
+   "examples": [
+    "Microsoft transact-structural query language T-SQL",
+    "Oracle PL/SQL",
+    "SoftRisk Technologies SoftRisk SQL",
+    "Structure query language SQL",
+    "Structured query language SQL",
+    "Transact-SQL",
+    "Windent SQL"
+   ],
+   "occupations": 173,
+   "hot_share": 0.855,
+   "in_demand_occupations": 25,
+   "top_occupations": [
+    "Actuaries",
+    "Biostatisticians",
+    "Blockchain Engineers",
+    "Clinical Data Managers",
+    "Computer and Information Research Scientists",
+    "Data Scientists",
+    "Database Administrators",
+    "Digital Forensics Analysts"
+   ]
+  },
+  "SQL Server": {
+   "examples": [
+    "Microsoft SQL Server"
+   ],
+   "occupations": 94,
+   "hot_share": 1.0,
+   "in_demand_occupations": 2,
+   "top_occupations": [
+    "Computer Programmers",
+    "Database Administrators",
+    "Actuaries",
+    "Bioinformatics Technicians",
+    "Biostatisticians",
+    "Business Intelligence Analysts",
+    "Clinical Data Managers",
+    "Computer Network Architects"
+   ]
+  },
+  "SVN": {
+   "examples": [
+    "Apache Subversion SVN"
+   ],
+   "occupations": 24,
+   "hot_share": 1.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Bioinformatics Technicians",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists",
+    "Computer and Information Research Scientists",
+    "Data Warehousing Specialists"
+   ]
+  },
+  "Scala": {
+   "examples": [
+    "Scala"
+   ],
+   "occupations": 23,
+   "hot_share": 1.0,
+   "in_demand_occupations": 2,
+   "top_occupations": [
+    "Computer and Information Research Scientists",
+    "Database Administrators",
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Data Scientists"
+   ]
+  },
+  "Scikit-learn": {
+   "examples": [
+    "Scikit-learn"
+   ],
+   "occupations": 2,
+   "hot_share": 0.0,
+   "in_demand_occupations": 2,
+   "top_occupations": [
+    "Computer and Information Research Scientists",
+    "Data Scientists"
+   ]
+  },
+  "Site Reliability Engineering": {
+   "examples": [
+    "Security incident management software"
+   ],
+   "occupations": 4,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Computer Network Architects",
+    "Computer Network Support Specialists",
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ]
+  },
+  "Snowflake": {
+   "examples": [
+    "Snowflake"
+   ],
+   "occupations": 6,
+   "hot_share": 1.0,
+   "in_demand_occupations": 5,
+   "top_occupations": [
+    "Business Intelligence Analysts",
+    "Computer and Information Research Scientists",
+    "Data Scientists",
+    "Database Administrators",
+    "Database Architects",
+    "Software Developers"
+   ]
+  },
+  "Spring Boot": {
+   "examples": [
+    "Spring Boot",
+    "Spring Framework"
+   ],
+   "occupations": 17,
+   "hot_share": 1.0,
+   "in_demand_occupations": 2,
+   "top_occupations": [
+    "Software Developers",
+    "Web Developers",
+    "Blockchain Engineers",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists"
+   ]
+  },
+  "Statistics": {
+   "examples": [
+    "Estima Regression Analysis of Time Series RATS",
+    "IBM SPSS Statistics",
+    "Statistical analysis software",
+    "Statistics software"
+   ],
+   "occupations": 101,
+   "hot_share": 0.891,
+   "in_demand_occupations": 4,
+   "top_occupations": [
+    "Biostatisticians",
+    "Statisticians",
+    "Actuaries",
+    "Bioinformatics Technicians",
+    "Business Intelligence Analysts",
+    "Clinical Data Managers",
+    "Computer Programmers",
+    "Computer Systems Analysts"
+   ]
+  },
+  "Swift": {
+   "examples": [
+    "Swift"
+   ],
+   "occupations": 25,
+   "hot_share": 1.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists",
+    "Database Administrators",
+    "Database Architects"
+   ]
+  },
+  "Tableau": {
+   "examples": [
+    "Tableau"
+   ],
+   "occupations": 73,
+   "hot_share": 1.0,
+   "in_demand_occupations": 17,
+   "top_occupations": [
+    "Actuaries",
+    "Business Intelligence Analysts",
+    "Data Scientists",
+    "Data Warehousing Specialists",
+    "Database Administrators",
+    "Database Architects",
+    "Health Informatics Specialists",
+    "Operations Research Analysts"
+   ]
+  },
+  "TensorFlow": {
+   "examples": [
+    "TensorFlow"
+   ],
+   "occupations": 5,
+   "hot_share": 1.0,
+   "in_demand_occupations": 2,
+   "top_occupations": [
+    "Computer and Information Research Scientists",
+    "Data Scientists",
+    "Software Developers",
+    "Financial Risk Specialists",
+    "Intelligence Analysts"
+   ]
+  },
+  "Terraform": {
+   "examples": [
+    "IBM Terraform"
+   ],
+   "occupations": 10,
+   "hot_share": 1.0,
+   "in_demand_occupations": 7,
+   "top_occupations": [
+    "Computer Network Architects",
+    "Computer Systems Engineers/Architects",
+    "Computer and Information Research Scientists",
+    "Database Administrators",
+    "Information Security Engineers",
+    "Software Developers",
+    "Blockchain Engineers",
+    "Digital Forensics Analysts"
+   ]
+  },
+  "Threat Modeling": {
+   "examples": [
+    "MITRE ATT&CK software"
+   ],
+   "occupations": 4,
+   "hot_share": 0.0,
+   "in_demand_occupations": 3,
+   "top_occupations": [
+    "Digital Forensics Analysts",
+    "Information Security Analysts",
+    "Penetration Testers",
+    "Security Management Specialists"
+   ]
+  },
+  "Time Series Analysis": {
+   "examples": [
+    "Estima Regression Analysis of Time Series RATS"
+   ],
+   "occupations": 2,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Economists",
+    "Environmental Economists"
+   ]
+  },
+  "TypeScript": {
+   "examples": [
+    "TypeScript"
+   ],
+   "occupations": 8,
+   "hot_share": 1.0,
+   "in_demand_occupations": 4,
+   "top_occupations": [
+    "Blockchain Engineers",
+    "Software Developers",
+    "Web Developers",
+    "Web and Digital Interface Designers",
+    "Computer Systems Engineers/Architects",
+    "Geographic Information Systems Technologists and Technicians",
+    "Video Game Designers",
+    "Photographic Process Workers and Processing Machine Operators"
+   ]
+  },
+  "Vector Databases": {
+   "examples": [
+    "Vector database software"
+   ],
+   "occupations": 1,
+   "hot_share": 0.0,
+   "in_demand_occupations": 1,
+   "top_occupations": [
+    "Computer and Information Research Scientists"
+   ]
+  },
+  "Vue.js": {
+   "examples": [
+    "Vue.js",
+    "e-on VUE"
+   ],
+   "occupations": 4,
+   "hot_share": 0.75,
+   "in_demand_occupations": 1,
+   "top_occupations": [
+    "Web Developers",
+    "Software Developers",
+    "Web and Digital Interface Designers",
+    "Urban and Regional Planners"
+   ]
+  },
+  "Vulnerability Management": {
+   "examples": [
+    "Network and system vulnerability assessment software"
+   ],
+   "occupations": 4,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Computer Network Architects",
+    "Computer Network Support Specialists",
+    "Information Security Analysts",
+    "Network and Computer Systems Administrators"
+   ]
+  },
+  "jQuery": {
+   "examples": [
+    "jQuery"
+   ],
+   "occupations": 27,
+   "hot_share": 1.0,
+   "in_demand_occupations": 1,
+   "top_occupations": [
+    "Web Developers",
+    "Business Intelligence Analysts",
+    "Computer Network Architects",
+    "Computer Programmers",
+    "Computer Systems Analysts",
+    "Computer Systems Engineers/Architects",
+    "Computer User Support Specialists",
+    "Database Administrators"
+   ]
+  },
+  "spaCy": {
+   "examples": [
+    "spaCy"
+   ],
+   "occupations": 1,
+   "hot_share": 0.0,
+   "in_demand_occupations": 0,
+   "top_occupations": [
+    "Data Scientists"
+   ]
+  }
+ },
+ "roles": {
+  "Data Scientist": {
+   "occupations": [
+    {
+     "soc": "15-2051.00",
+     "title": "Data Scientists"
+    }
+   ],
+   "skills": {
+    "AWS": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Agile & Scrum": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Amazon SageMaker": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Apache Airflow": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Kafka": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Pig": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Apache Spark": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Azure": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Bash": {
+     "hot": true,
+     "in_demand": false
+    },
+    "BigQuery": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Business Intelligence": {
+     "hot": true,
+     "in_demand": true
+    },
+    "C#": {
+     "hot": true,
+     "in_demand": false
+    },
+    "C++": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Cassandra": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Docker": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Elasticsearch": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Excel": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Flask": {
+     "hot": false,
+     "in_demand": false
+    },
+    "GCP": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Git": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Go": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Gradient Boosting": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Hadoop": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Hive": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Java": {
+     "hot": true,
+     "in_demand": false
+    },
+    "JavaScript": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Jenkins": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Jupyter": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Keras": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Kubeflow": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Kubernetes": {
+     "hot": true,
+     "in_demand": false
+    },
+    "LLM APIs": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Linux": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Looker": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MATLAB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MLflow": {
+     "hot": false,
+     "in_demand": false
+    },
+    "MongoDB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "NoSQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "NumPy": {
+     "hot": false,
+     "in_demand": true
+    },
+    "Pandas": {
+     "hot": false,
+     "in_demand": true
+    },
+    "Perl": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PostgreSQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PyTorch": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Python": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Qlik": {
+     "hot": false,
+     "in_demand": false
+    },
+    "R": {
+     "hot": true,
+     "in_demand": true
+    },
+    "REST APIs": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Redshift": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Ruby": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SAS": {
+     "hot": true,
+     "in_demand": true
+    },
+    "SIEM": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SPSS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SQL": {
+     "hot": true,
+     "in_demand": true
+    },
+    "SQL Server": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Scala": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Scikit-learn": {
+     "hot": false,
+     "in_demand": true
+    },
+    "Snowflake": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Statistics": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Tableau": {
+     "hot": true,
+     "in_demand": true
+    },
+    "TensorFlow": {
+     "hot": true,
+     "in_demand": true
+    },
+    "spaCy": {
+     "hot": false,
+     "in_demand": false
+    }
+   },
+   "examples_total": 87
+  },
+  "Data Analyst": {
+   "occupations": [
+    {
+     "soc": "15-2041.00",
+     "title": "Statisticians"
+    },
+    {
+     "soc": "15-2051.01",
+     "title": "Business Intelligence Analysts"
+    }
+   ],
+   "skills": {
+    ".NET": {
+     "hot": true,
+     "in_demand": false
+    },
+    "AWS": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Agile & Scrum": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Kafka": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Pig": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Apache Spark": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Azure": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Bash": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Business Intelligence": {
+     "hot": true,
+     "in_demand": true
+    },
+    "C#": {
+     "hot": true,
+     "in_demand": false
+    },
+    "C++": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Cassandra": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Data Modeling": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Data Warehousing": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Django": {
+     "hot": true,
+     "in_demand": false
+    },
+    "DynamoDB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Elasticsearch": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Excel": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Git": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Go": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Google Analytics": {
+     "hot": true,
+     "in_demand": false
+    },
+    "HTML/CSS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Hadoop": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Hive": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Informatica/SSIS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Java": {
+     "hot": true,
+     "in_demand": false
+    },
+    "JavaScript": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Linux": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Looker": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MATLAB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MongoDB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MySQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "NoSQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Oracle Database": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PHP": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Perl": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PostgreSQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Python": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Qlik": {
+     "hot": false,
+     "in_demand": false
+    },
+    "R": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Redshift": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Ruby": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SAS": {
+     "hot": true,
+     "in_demand": true
+    },
+    "SIEM": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SPSS": {
+     "hot": true,
+     "in_demand": true
+    },
+    "SQL": {
+     "hot": true,
+     "in_demand": true
+    },
+    "SQL Server": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Scala": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Snowflake": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Statistics": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Swift": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Tableau": {
+     "hot": true,
+     "in_demand": true
+    },
+    "jQuery": {
+     "hot": true,
+     "in_demand": false
+    }
+   },
+   "examples_total": 242
+  },
+  "BI Developer": {
+   "occupations": [
+    {
+     "soc": "15-1243.01",
+     "title": "Data Warehousing Specialists"
+    },
+    {
+     "soc": "15-2051.01",
+     "title": "Business Intelligence Analysts"
+    }
+   ],
+   "skills": {
+    ".NET": {
+     "hot": true,
+     "in_demand": false
+    },
+    "AWS": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Agile & Scrum": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Kafka": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Pig": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Apache Spark": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Azure": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Bash": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Business Intelligence": {
+     "hot": true,
+     "in_demand": true
+    },
+    "C#": {
+     "hot": true,
+     "in_demand": false
+    },
+    "C++": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Cassandra": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Data Modeling": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Data Warehousing": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Django": {
+     "hot": true,
+     "in_demand": false
+    },
+    "DynamoDB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Elasticsearch": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Excel": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Git": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Go": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Google Analytics": {
+     "hot": true,
+     "in_demand": false
+    },
+    "HTML/CSS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Hadoop": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Hive": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Informatica/SSIS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Java": {
+     "hot": true,
+     "in_demand": false
+    },
+    "JavaScript": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Linux": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Looker": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MATLAB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MongoDB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MySQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "NoSQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Oracle Database": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PHP": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Perl": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PostgreSQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Python": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Qlik": {
+     "hot": false,
+     "in_demand": false
+    },
+    "R": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Redshift": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Ruby": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SAS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SIEM": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SPSS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SQL": {
+     "hot": true,
+     "in_demand": true
+    },
+    "SQL Server": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SVN": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Scala": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Snowflake": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Statistics": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Swift": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Tableau": {
+     "hot": true,
+     "in_demand": true
+    },
+    "jQuery": {
+     "hot": true,
+     "in_demand": false
+    }
+   },
+   "examples_total": 259
+  },
+  "ML Engineer": {
+   "occupations": [
+    {
+     "soc": "15-1221.00",
+     "title": "Computer and Information Research Scientists"
+    },
+    {
+     "soc": "15-2051.00",
+     "title": "Data Scientists"
+    }
+   ],
+   "skills": {
+    ".NET": {
+     "hot": false,
+     "in_demand": false
+    },
+    "AWS": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Agile & Scrum": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Amazon SageMaker": {
+     "hot": false,
+     "in_demand": true
+    },
+    "Ansible": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Airflow": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Apache Kafka": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Pig": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Apache Spark": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Azure": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Bash": {
+     "hot": true,
+     "in_demand": true
+    },
+    "BigQuery": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Business Intelligence": {
+     "hot": true,
+     "in_demand": true
+    },
+    "C#": {
+     "hot": true,
+     "in_demand": false
+    },
+    "C++": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Cassandra": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Data Visualization": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Django": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Docker": {
+     "hot": true,
+     "in_demand": true
+    },
+    "DynamoDB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Elasticsearch": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Excel": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Flask": {
+     "hot": false,
+     "in_demand": false
+    },
+    "GCP": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Git": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Go": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Google Analytics": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Gradient Boosting": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Hadoop": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Hive": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Hugging Face": {
+     "hot": false,
+     "in_demand": true
+    },
+    "Java": {
+     "hot": true,
+     "in_demand": true
+    },
+    "JavaScript": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Jenkins": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Jupyter": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Keras": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Kubeflow": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Kubernetes": {
+     "hot": true,
+     "in_demand": true
+    },
+    "LLM APIs": {
+     "hot": true,
+     "in_demand": false
+    },
+    "LangChain": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Linux": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Looker": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MATLAB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MLflow": {
+     "hot": false,
+     "in_demand": false
+    },
+    "MongoDB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MySQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "NoSQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Node.js": {
+     "hot": true,
+     "in_demand": false
+    },
+    "NumPy": {
+     "hot": false,
+     "in_demand": true
+    },
+    "Observability": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Oracle Database": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PHP": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Pandas": {
+     "hot": false,
+     "in_demand": true
+    },
+    "Perl": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PostgreSQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Puppet/Chef": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PyTorch": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Python": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Qlik": {
+     "hot": false,
+     "in_demand": false
+    },
+    "R": {
+     "hot": true,
+     "in_demand": true
+    },
+    "REST APIs": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Redis": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Redshift": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Ruby": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SAS": {
+     "hot": true,
+     "in_demand": true
+    },
+    "SIEM": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SPSS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SQL": {
+     "hot": true,
+     "in_demand": true
+    },
+    "SQL Server": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SVN": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Scala": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Scikit-learn": {
+     "hot": false,
+     "in_demand": true
+    },
+    "Snowflake": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Statistics": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Tableau": {
+     "hot": true,
+     "in_demand": true
+    },
+    "TensorFlow": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Terraform": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Vector Databases": {
+     "hot": false,
+     "in_demand": true
+    },
+    "spaCy": {
+     "hot": false,
+     "in_demand": false
+    }
+   },
+   "examples_total": 194
+  },
+  "AI Engineer": {
+   "occupations": [
+    {
+     "soc": "15-1221.00",
+     "title": "Computer and Information Research Scientists"
+    }
+   ],
+   "skills": {
+    ".NET": {
+     "hot": false,
+     "in_demand": false
+    },
+    "AWS": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Amazon SageMaker": {
+     "hot": false,
+     "in_demand": true
+    },
+    "Ansible": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Airflow": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Apache Kafka": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Pig": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Apache Spark": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Azure": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Bash": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Business Intelligence": {
+     "hot": true,
+     "in_demand": false
+    },
+    "C#": {
+     "hot": true,
+     "in_demand": false
+    },
+    "C++": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Cassandra": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Data Visualization": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Django": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Docker": {
+     "hot": true,
+     "in_demand": true
+    },
+    "DynamoDB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Elasticsearch": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Excel": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Git": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Go": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Google Analytics": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Hadoop": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Hive": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Hugging Face": {
+     "hot": false,
+     "in_demand": true
+    },
+    "Java": {
+     "hot": true,
+     "in_demand": true
+    },
+    "JavaScript": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Jenkins": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Kubernetes": {
+     "hot": true,
+     "in_demand": true
+    },
+    "LLM APIs": {
+     "hot": true,
+     "in_demand": false
+    },
+    "LangChain": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Linux": {
+     "hot": true,
+     "in_demand": true
+    },
+    "MATLAB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MongoDB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MySQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "NoSQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Node.js": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Observability": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Oracle Database": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PHP": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Pandas": {
+     "hot": false,
+     "in_demand": true
+    },
+    "Perl": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PostgreSQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Puppet/Chef": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PyTorch": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Python": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Qlik": {
+     "hot": false,
+     "in_demand": false
+    },
+    "R": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Redis": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Redshift": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Ruby": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SAS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SIEM": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SPSS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SQL": {
+     "hot": true,
+     "in_demand": true
+    },
+    "SQL Server": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SVN": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Scala": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Scikit-learn": {
+     "hot": false,
+     "in_demand": true
+    },
+    "Snowflake": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Statistics": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Tableau": {
+     "hot": true,
+     "in_demand": false
+    },
+    "TensorFlow": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Terraform": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Vector Databases": {
+     "hot": false,
+     "in_demand": true
+    }
+   },
+   "examples_total": 164
+  },
+  "Data Engineer": {
+   "occupations": [
+    {
+     "soc": "15-1243.00",
+     "title": "Database Architects"
+    },
+    {
+     "soc": "15-1243.01",
+     "title": "Data Warehousing Specialists"
+    }
+   ],
+   "skills": {
+    ".NET": {
+     "hot": true,
+     "in_demand": false
+    },
+    "AWS": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Agile & Scrum": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Angular": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Ansible": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Airflow": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Kafka": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Pig": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Apache Spark": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Automated Testing": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Azure": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Bash": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Business Intelligence": {
+     "hot": true,
+     "in_demand": true
+    },
+    "C#": {
+     "hot": true,
+     "in_demand": false
+    },
+    "C++": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Cassandra": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Data Modeling": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Data Quality": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Django": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Docker": {
+     "hot": true,
+     "in_demand": false
+    },
+    "DynamoDB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Elasticsearch": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Excel": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Git": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Go": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Google Analytics": {
+     "hot": true,
+     "in_demand": false
+    },
+    "HTML/CSS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Hadoop": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Hive": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Informatica/SSIS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Java": {
+     "hot": true,
+     "in_demand": false
+    },
+    "JavaScript": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Kubernetes": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Linux": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MATLAB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MongoDB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MySQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "NoSQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Node.js": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Oracle Database": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PHP": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Perl": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PostgreSQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Puppet/Chef": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Python": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Qlik": {
+     "hot": false,
+     "in_demand": false
+    },
+    "R": {
+     "hot": true,
+     "in_demand": false
+    },
+    "React": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Redshift": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Ruby": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SAS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SIEM": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SPSS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SQL": {
+     "hot": true,
+     "in_demand": true
+    },
+    "SQL Server": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SVN": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Scala": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Snowflake": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Spring Boot": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Statistics": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Swift": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Tableau": {
+     "hot": true,
+     "in_demand": true
+    },
+    "jQuery": {
+     "hot": true,
+     "in_demand": false
+    }
+   },
+   "examples_total": 348
+  },
+  "Software Engineer": {
+   "occupations": [
+    {
+     "soc": "15-1252.00",
+     "title": "Software Developers"
+    },
+    {
+     "soc": "15-1254.00",
+     "title": "Web Developers"
+    }
+   ],
+   "skills": {
+    ".NET": {
+     "hot": true,
+     "in_demand": false
+    },
+    "AWS": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Agile & Scrum": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Angular": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Ansible": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Airflow": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Kafka": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Apache Pig": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Apache Spark": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Automated Testing": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Azure": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Bash": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Business Intelligence": {
+     "hot": true,
+     "in_demand": false
+    },
+    "C#": {
+     "hot": true,
+     "in_demand": true
+    },
+    "C++": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Cassandra": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Data Analysis": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Django": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Docker": {
+     "hot": true,
+     "in_demand": true
+    },
+    "DynamoDB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Elasticsearch": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Excel": {
+     "hot": true,
+     "in_demand": false
+    },
+    "GCP": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Git": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Go": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Google Analytics": {
+     "hot": true,
+     "in_demand": false
+    },
+    "GraphQL": {
+     "hot": true,
+     "in_demand": true
+    },
+    "HTML/CSS": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Hadoop": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Hive": {
+     "hot": true,
+     "in_demand": false
+    },
+    "IAM": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Informatica/SSIS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Java": {
+     "hot": true,
+     "in_demand": true
+    },
+    "JavaScript": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Jenkins": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Kotlin": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Kubernetes": {
+     "hot": true,
+     "in_demand": true
+    },
+    "LLM APIs": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Linux": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Looker": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MATLAB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Mobile Development": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MongoDB": {
+     "hot": true,
+     "in_demand": true
+    },
+    "MySQL": {
+     "hot": true,
+     "in_demand": true
+    },
+    "NoSQL": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Node.js": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Observability": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Oracle Database": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PHP": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Perl": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PostgreSQL": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Puppet/Chef": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PyTorch": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Python": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Qlik": {
+     "hot": false,
+     "in_demand": false
+    },
+    "R": {
+     "hot": true,
+     "in_demand": false
+    },
+    "REST APIs": {
+     "hot": false,
+     "in_demand": true
+    },
+    "React": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Redis": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Redshift": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Redux": {
+     "hot": false,
+     "in_demand": true
+    },
+    "Ruby": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SAS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SIEM": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SPSS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SQL": {
+     "hot": true,
+     "in_demand": true
+    },
+    "SQL Server": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SVN": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Scala": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Snowflake": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Spring Boot": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Statistics": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Swift": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Tableau": {
+     "hot": true,
+     "in_demand": false
+    },
+    "TensorFlow": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Terraform": {
+     "hot": true,
+     "in_demand": true
+    },
+    "TypeScript": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Vue.js": {
+     "hot": true,
+     "in_demand": true
+    },
+    "jQuery": {
+     "hot": true,
+     "in_demand": true
+    }
+   },
+   "examples_total": 465
+  },
+  "DevOps Engineer": {
+   "occupations": [
+    {
+     "soc": "15-1244.00",
+     "title": "Network and Computer Systems Administrators"
+    },
+    {
+     "soc": "15-1299.08",
+     "title": "Computer Systems Engineers/Architects"
+    }
+   ],
+   "skills": {
+    ".NET": {
+     "hot": true,
+     "in_demand": false
+    },
+    "AWS": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Agile & Scrum": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Angular": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Ansible": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Apache Airflow": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Kafka": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Pig": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Apache Spark": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Automated Testing": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Azure": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Bash": {
+     "hot": true,
+     "in_demand": true
+    },
+    "C#": {
+     "hot": true,
+     "in_demand": false
+    },
+    "C++": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Cassandra": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Django": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Docker": {
+     "hot": true,
+     "in_demand": true
+    },
+    "DynamoDB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Elasticsearch": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Excel": {
+     "hot": true,
+     "in_demand": true
+    },
+    "GCP": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Git": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Go": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Google Analytics": {
+     "hot": true,
+     "in_demand": false
+    },
+    "GraphQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "HTML/CSS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Hadoop": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Hive": {
+     "hot": true,
+     "in_demand": false
+    },
+    "IAM": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Informatica/SSIS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Java": {
+     "hot": true,
+     "in_demand": true
+    },
+    "JavaScript": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Jenkins": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Kubernetes": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Linux": {
+     "hot": true,
+     "in_demand": true
+    },
+    "MATLAB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MongoDB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MySQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "NoSQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Node.js": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Observability": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Oracle Database": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PHP": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Perl": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PostgreSQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Puppet/Chef": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Python": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Qlik": {
+     "hot": false,
+     "in_demand": false
+    },
+    "R": {
+     "hot": true,
+     "in_demand": false
+    },
+    "React": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Redis": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Redshift": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Ruby": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SAS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SIEM": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SPSS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SQL": {
+     "hot": true,
+     "in_demand": true
+    },
+    "SQL Server": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SVN": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Scala": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Site Reliability Engineering": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Spring Boot": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Statistics": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Swift": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Tableau": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Terraform": {
+     "hot": true,
+     "in_demand": true
+    },
+    "TypeScript": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Vulnerability Management": {
+     "hot": false,
+     "in_demand": false
+    },
+    "jQuery": {
+     "hot": true,
+     "in_demand": false
+    }
+   },
+   "examples_total": 354
+  },
+  "Cloud Engineer": {
+   "occupations": [
+    {
+     "soc": "15-1241.00",
+     "title": "Computer Network Architects"
+    },
+    {
+     "soc": "15-1299.08",
+     "title": "Computer Systems Engineers/Architects"
+    }
+   ],
+   "skills": {
+    ".NET": {
+     "hot": true,
+     "in_demand": false
+    },
+    "AWS": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Agile & Scrum": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Angular": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Ansible": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Apache Airflow": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Kafka": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Pig": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Apache Spark": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Automated Testing": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Azure": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Bash": {
+     "hot": true,
+     "in_demand": true
+    },
+    "C#": {
+     "hot": true,
+     "in_demand": false
+    },
+    "C++": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Cassandra": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Django": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Docker": {
+     "hot": true,
+     "in_demand": true
+    },
+    "DynamoDB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Elasticsearch": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Excel": {
+     "hot": true,
+     "in_demand": true
+    },
+    "GCP": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Git": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Go": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Google Analytics": {
+     "hot": true,
+     "in_demand": false
+    },
+    "GraphQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "HTML/CSS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Hadoop": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Hive": {
+     "hot": true,
+     "in_demand": false
+    },
+    "IAM": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Informatica/SSIS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Java": {
+     "hot": true,
+     "in_demand": true
+    },
+    "JavaScript": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Jenkins": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Kubernetes": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Linux": {
+     "hot": true,
+     "in_demand": true
+    },
+    "MATLAB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Mobile Development": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MongoDB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MySQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "NoSQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Node.js": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Observability": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Oracle Database": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PHP": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Penetration Testing": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Perl": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PostgreSQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Puppet/Chef": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Python": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Qlik": {
+     "hot": false,
+     "in_demand": false
+    },
+    "R": {
+     "hot": true,
+     "in_demand": false
+    },
+    "React": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Redis": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Redshift": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Ruby": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SAS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SIEM": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SPSS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SQL": {
+     "hot": true,
+     "in_demand": true
+    },
+    "SQL Server": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SVN": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Scala": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Site Reliability Engineering": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Spring Boot": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Statistics": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Swift": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Tableau": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Terraform": {
+     "hot": true,
+     "in_demand": true
+    },
+    "TypeScript": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Vulnerability Management": {
+     "hot": false,
+     "in_demand": false
+    },
+    "jQuery": {
+     "hot": true,
+     "in_demand": false
+    }
+   },
+   "examples_total": 371
+  },
+  "Security Engineer": {
+   "occupations": [
+    {
+     "soc": "15-1212.00",
+     "title": "Information Security Analysts"
+    }
+   ],
+   "skills": {
+    ".NET": {
+     "hot": true,
+     "in_demand": false
+    },
+    "AWS": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Agile & Scrum": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Angular": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Ansible": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Kafka": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Apache Pig": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Apache Spark": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Automated Testing": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Azure": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Bash": {
+     "hot": true,
+     "in_demand": false
+    },
+    "C#": {
+     "hot": true,
+     "in_demand": false
+    },
+    "C++": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Cassandra": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Django": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Docker": {
+     "hot": true,
+     "in_demand": false
+    },
+    "DynamoDB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Elasticsearch": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Excel": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Git": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Go": {
+     "hot": true,
+     "in_demand": false
+    },
+    "HTML/CSS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Hadoop": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Hive": {
+     "hot": true,
+     "in_demand": false
+    },
+    "IAM": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Informatica/SSIS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Java": {
+     "hot": true,
+     "in_demand": false
+    },
+    "JavaScript": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Kubernetes": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Linux": {
+     "hot": true,
+     "in_demand": true
+    },
+    "MATLAB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MongoDB": {
+     "hot": true,
+     "in_demand": false
+    },
+    "MySQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Network Security": {
+     "hot": false,
+     "in_demand": false
+    },
+    "NoSQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Node.js": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Oracle Database": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PHP": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Penetration Testing": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Perl": {
+     "hot": true,
+     "in_demand": false
+    },
+    "PostgreSQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Puppet/Chef": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Python": {
+     "hot": true,
+     "in_demand": true
+    },
+    "Qlik": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Redshift": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Ruby": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SAS": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SIEM": {
+     "hot": true,
+     "in_demand": true
+    },
+    "SQL": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SQL Server": {
+     "hot": true,
+     "in_demand": false
+    },
+    "SVN": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Scala": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Site Reliability Engineering": {
+     "hot": false,
+     "in_demand": false
+    },
+    "Spring Boot": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Swift": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Tableau": {
+     "hot": true,
+     "in_demand": false
+    },
+    "Threat Modeling": {
+     "hot": false,
+     "in_demand": true
+    },
+    "Vulnerability Management": {
+     "hot": false,
+     "in_demand": false
+    }
+   },
+   "examples_total": 245
+  }
+ },
+ "aliases": {
+  "SQL": [
+   "microsoft transact-structural query language t-sql",
+   "oracle pl/sql",
+   "softrisk technologies softrisk sql",
+   "structure query language sql",
+   "structured query language sql",
+   "windent sql"
+  ],
+  "AWS": [
+   "amazon elastic compute cloud ec2",
+   "amazon web services aws cloudformation",
+   "amazon web services aws software"
+  ],
+  "Hadoop": [
+   "apache hadoop"
+  ],
+  "Qlik": [
+   "qlik software",
+   "qlik tech qlikview"
+  ],
+  "MATLAB": [
+   "the mathworks matlab"
+  ],
+  "Data Visualization": [
+   "data visualization software"
+  ],
+  "Data Warehousing": [
+   "data warehouse software",
+   "data warehousing software"
+  ],
+  "HTML/CSS": [
+   "cascading style sheets css",
+   "dynamic hypertext markup language dhtml",
+   "hypertext markup language html",
+   "syntactically awesome style sheets sass"
+  ],
+  "Cassandra": [
+   "apache cassandra"
+  ],
+  "Looker": [
+   "google looker analytics"
+  ],
+  "Azure": [
+   "microsoft azure software"
+  ],
+  ".NET": [
+   "microsoft .net framework",
+   "microsoft asp.net",
+   "microsoft asp.net core mvc",
+   "microsoft visual c# .net"
+  ],
+  "Java": [
+   "oracle java"
+  ],
+  "Business Intelligence": [
+   "bing for power bi",
+   "business intelligence software",
+   "business intelligence system software",
+   "ibm cognos business intelligence",
+   "microsoft business intelligence bi",
+   "microsoft power bi",
+   "oracle business intelligence discoverer",
+   "oracle business intelligence publisher",
+   "oracle business intelligence suite",
+   "sap business intelligence"
+  ],
+  "Statistics": [
+   "statistical analysis software",
+   "statistics software"
+  ],
+  "DynamoDB": [
+   "amazon dynamodb"
+  ],
+  "Ansible": [
+   "ansible software"
+  ],
+  "Informatica/SSIS": [
+   "informatica software",
+   "microsoft sql server integration services ssis"
+  ],
+  "Data Analysis": [
+   "anadigm designer2 eda",
+   "data analysis software",
+   "en route descent advisor eda"
+  ],
+  "Angular": [
+   "google angular"
+  ],
+  "SVN": [
+   "apache subversion svn"
+  ],
+  "JavaScript": [
+   "ext js",
+   "mti systems costimator js"
+  ],
+  "IAM": [
+   "active directory software",
+   "microsoft active directory",
+   "single sign-on sso"
+  ],
+  "Threat Modeling": [
+   "mitre att&ck software"
+  ],
+  "SAS": [
+   "digital analysis tests and statistics datas for sas",
+   "sas enterprise miner"
+  ],
+  "Deep Learning": [
+   "neural network modeling software"
+  ],
+  "Computer Vision": [
+   "digital image processing software",
+   "image processing software",
+   "image processing systems",
+   "medical image processing software"
+  ],
+  "Automated Testing": [
+   "integration testing software",
+   "test automation software",
+   "unit testing software"
+  ],
+  "Data Governance": [
+   "oracle master data management mdm suite",
+   "sap master data management mdm"
+  ],
+  "Git": [
+   "version control software"
+  ],
+  "SIEM": [
+   "ibm qradar siem"
+  ],
+  "Vulnerability Management": [
+   "network and system vulnerability assessment software"
+  ],
+  "Network Security": [
+   "network security auditing software"
+  ],
+  "Penetration Testing": [
+   "penetration testing software"
+  ],
+  "Site Reliability Engineering": [
+   "security incident management software"
+  ],
+  "Observability": [
+   "grafana labs grafana cloud"
+  ],
+  "Terraform": [
+   "ibm terraform"
+  ],
+  "Jenkins": [
+   "jenkins ci"
+  ],
+  "Vector Databases": [
+   "vector database software"
+  ],
+  "ETL/ELT": [
+   "amazon data pipeline"
+  ],
+  "Data Modeling": [
+   "data modeling software"
+  ],
+  "Data Quality": [
+   "data validation software"
+  ],
+  "Bash": [
+   "dos shell script"
+  ],
+  "GCP": [
+   "google cloud software"
+  ],
+  "CI/CD": [
+   "continuous integration software"
+  ],
+  "Jupyter": [
+   "jupyter software"
+  ],
+  "PHP": [
+   "hypertext preprocessor php"
+  ],
+  "Vue.js": [
+   "e-on vue"
+  ],
+  "NLP": [
+   "text mining software"
+  ]
+ }
+}
