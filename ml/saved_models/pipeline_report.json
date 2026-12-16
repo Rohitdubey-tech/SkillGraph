@@ -1,0 +1,163 @@
+{
+  "generated_at": "2026-12-21T01:22:14",
+  "sources": {
+    "synthetic-demo-v1": 6328
+  },
+  "reference_datasets": [
+    {
+      "dataset": "O*NET 31.1 Software Skills",
+      "source_url": "https://www.onetcenter.org/dl_files/database/db_31_1_csv/software_skills.csv",
+      "license": "CC BY 4.0",
+      "attribution": "Includes information from the O*NET 31.1 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under the CC BY 4.0 license. Modified by SkillGraph (mapped onto its skill taxonomy); USDOL/ETA has not approved, endorsed or tested these modifications.",
+      "rows": 31821,
+      "occupations": 923,
+      "examples_total": 8753,
+      "examples_mapped": 176,
+      "skills_covered": 110
+    }
+  ],
+  "synthetic_postings": 6328,
+  "real_postings": 0,
+  "postings_analyzed": 6328,
+  "date_range": [
+    "2024-01-01",
+    "2026-11-01"
+  ],
+  "unique_skills": 162,
+  "taxonomy_size": 174,
+  "job_skill_links": 69049,
+  "avg_skills_per_job": 10.91,
+  "windows": {
+    "recent": [
+      "2026-06-01",
+      "2026-07-01",
+      "2026-08-01",
+      "2026-09-01",
+      "2026-10-01",
+      "2026-11-01"
+    ],
+    "previous": [
+      "2025-12-01",
+      "2026-01-01",
+      "2026-02-01",
+      "2026-03-01",
+      "2026-04-01",
+      "2026-05-01"
+    ],
+    "year_ago": [
+      "2025-06-01",
+      "2025-07-01",
+      "2025-08-01",
+      "2025-09-01",
+      "2025-10-01",
+      "2025-11-01"
+    ],
+    "trend": [
+      "2025-12-01",
+      "2026-01-01",
+      "2026-02-01",
+      "2026-03-01",
+      "2026-04-01",
+      "2026-05-01",
+      "2026-06-01",
+      "2026-07-01",
+      "2026-08-01",
+      "2026-09-01",
+      "2026-10-01",
+      "2026-11-01"
+    ]
+  },
+  "extraction_eval": {
+    "evaluated_on": "synthetic generator labels (not human annotation)",
+    "precision": 0.9987,
+    "recall": 0.9981,
+    "f1": 0.9984,
+    "requirement_accuracy": 0.9888,
+    "top_false_positives": [
+      [
+        "Business Intelligence",
+        63
+      ],
+      [
+        "Large Language Models",
+        15
+      ],
+      [
+        "Machine Learning",
+        12
+      ]
+    ],
+    "top_false_negatives": [
+      [
+        "R",
+        70
+      ],
+      [
+        "Go",
+        62
+      ]
+    ]
+  },
+  "graph": {
+    "nodes": 162,
+    "edges": 2588,
+    "prerequisite_links": 561
+  },
+  "clustering": {
+    "k": 9,
+    "silhouette": 0.27778345346450806,
+    "ari_vs_roles": 0.9392841134166178,
+    "purity": 0.9578065739570164,
+    "silhouette_by_k": {
+      "6": 0.2539442181587219,
+      "7": 0.27226004004478455,
+      "8": 0.2768104672431946,
+      "9": 0.27778345346450806,
+      "10": 0.24233917891979218,
+      "11": 0.23846818506717682,
+      "12": 0.22625914216041565,
+      "13": 0.1960575133562088,
+      "14": 0.2117765247821808
+    },
+    "n_features": 159
+  },
+  "forecast": {
+    "best_model": "XGBoost",
+    "skills_forecast": 154,
+    "overall": {
+      "ARIMA(1,1,0)": {
+        "mae": 1.0715353275500576,
+        "rmse": 1.4687630266370368,
+        "mape": 25.57291817973695,
+        "n": 4158
+      },
+      "Linear Regression": {
+        "mae": 1.2850165658641743,
+        "rmse": 2.2475028742297583,
+        "mape": 27.232286371185538,
+        "n": 4158
+      },
+      "Naive (persistence)": {
+        "mae": 1.0643739227261286,
+        "rmse": 1.455863596340895,
+        "mape": 25.365429612489503,
+        "n": 4158
+      },
+      "Random Forest": {
+        "mae": 0.974787465857668,
+        "rmse": 1.3464693181649747,
+        "mape": 22.205951445664283,
+        "n": 4158
+      },
+      "XGBoost": {
+        "mae": 0.9577047949972307,
+        "rmse": 1.3148098104382506,
+        "mape": 22.36752233224837,
+        "n": 4158
+      }
+    }
+  },
+  "embedding_backend": "sentence-transformers:all-MiniLM-L6-v2 (reused)",
+  "nlp": "taxonomy matcher + context rules (batch); spaCy en_core_web_sm for single-document analysis",
+  "runtime_seconds": 45.0
+}
