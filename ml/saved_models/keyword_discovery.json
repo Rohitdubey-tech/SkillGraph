@@ -1,0 +1,479 @@
+{
+  "novel_candidates": [
+    {
+      "term": "servers",
+      "recent_df": 1.42,
+      "previous_df": 0.09,
+      "growth": 6.68,
+      "mean_tfidf": 0.0026,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "threat",
+      "recent_df": 1.6,
+      "previous_df": 0.54,
+      "growth": 1.99,
+      "mean_tfidf": 0.0037,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "agents",
+      "recent_df": 2.23,
+      "previous_df": 0.89,
+      "growth": 1.49,
+      "mean_tfidf": 0.0041,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "production bachelor degree",
+      "recent_df": 1.96,
+      "previous_df": 0.72,
+      "growth": 1.74,
+      "mean_tfidf": 0.0034,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "hands-on model",
+      "recent_df": 1.69,
+      "previous_df": 0.63,
+      "growth": 1.7,
+      "mean_tfidf": 0.0028,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "security",
+      "recent_df": 7.93,
+      "previous_df": 6.08,
+      "growth": 0.3,
+      "mean_tfidf": 0.0148,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "production hands-on",
+      "recent_df": 8.37,
+      "previous_df": 5.9,
+      "growth": 0.42,
+      "mean_tfidf": 0.0105,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "programming proficiency",
+      "recent_df": 1.07,
+      "previous_df": 0.36,
+      "growth": 1.99,
+      "mean_tfidf": 0.002,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "network",
+      "recent_df": 4.01,
+      "previous_df": 2.59,
+      "growth": 0.54,
+      "mean_tfidf": 0.0066,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "identity access management",
+      "recent_df": 2.23,
+      "previous_df": 1.25,
+      "growth": 0.78,
+      "mean_tfidf": 0.0046,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "identity access",
+      "recent_df": 2.23,
+      "previous_df": 1.25,
+      "growth": 0.78,
+      "mean_tfidf": 0.0046,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "identity",
+      "recent_df": 2.23,
+      "previous_df": 1.25,
+      "growth": 0.78,
+      "mean_tfidf": 0.0046,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "access",
+      "recent_df": 2.23,
+      "previous_df": 1.25,
+      "growth": 0.78,
+      "mean_tfidf": 0.0046,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "access management",
+      "recent_df": 2.23,
+      "previous_df": 1.25,
+      "growth": 0.78,
+      "mean_tfidf": 0.0046,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "field cloud",
+      "recent_df": 1.07,
+      "previous_df": 0.45,
+      "growth": 1.39,
+      "mean_tfidf": 0.0025,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "related field cloud",
+      "recent_df": 1.07,
+      "previous_df": 0.45,
+      "growth": 1.39,
+      "mean_tfidf": 0.0025,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "required phd",
+      "recent_df": 1.6,
+      "previous_df": 0.72,
+      "growth": 1.24,
+      "mean_tfidf": 0.0028,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "required phd computer",
+      "recent_df": 1.6,
+      "previous_df": 0.72,
+      "growth": 1.24,
+      "mean_tfidf": 0.0028,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "production phd computer",
+      "recent_df": 1.96,
+      "previous_df": 0.98,
+      "growth": 0.99,
+      "mean_tfidf": 0.0034,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "production phd",
+      "recent_df": 1.96,
+      "previous_df": 0.98,
+      "growth": 0.99,
+      "mean_tfidf": 0.0034,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "great exposure",
+      "recent_df": 1.51,
+      "previous_df": 0.72,
+      "growth": 1.12,
+      "mean_tfidf": 0.003,
+      "in_taxonomy": false,
+      "maps_to": []
+    },
+    {
+      "term": "queries",
+      "recent_df": 12.2,
+      "previous_df": 9.75,
+      "growth": 0.25,
+      "mean_tfidf": 0.013,
+      "in_taxonomy": false,
+      "maps_to": []
+    }
+  ],
+  "rising_known_terms": [
+    {
+      "term": "mcp",
+      "recent_df": 1.42,
+      "previous_df": 0.09,
+      "growth": 6.68,
+      "mean_tfidf": 0.0026,
+      "in_taxonomy": true,
+      "maps_to": [
+        "Model Context Protocol"
+      ]
+    },
+    {
+      "term": "mcp servers",
+      "recent_df": 1.42,
+      "previous_df": 0.09,
+      "growth": 6.68,
+      "mean_tfidf": 0.0026,
+      "in_taxonomy": true,
+      "maps_to": [
+        "Model Context Protocol"
+      ]
+    },
+    {
+      "term": "threat modeling",
+      "recent_df": 1.6,
+      "previous_df": 0.54,
+      "growth": 1.99,
+      "mean_tfidf": 0.0037,
+      "in_taxonomy": true,
+      "maps_to": [
+        "Threat Modeling"
+      ]
+    },
+    {
+      "term": "ai agents",
+      "recent_df": 2.23,
+      "previous_df": 0.89,
+      "growth": 1.49,
+      "mean_tfidf": 0.0041,
+      "in_taxonomy": true,
+      "maps_to": [
+        "AI Agents"
+      ]
+    },
+    {
+      "term": "understanding docker",
+      "recent_df": 2.85,
+      "previous_df": 1.25,
+      "growth": 1.28,
+      "mean_tfidf": 0.0047,
+      "in_taxonomy": true,
+      "maps_to": [
+        "Docker"
+      ]
+    },
+    {
+      "term": "solid understanding docker",
+      "recent_df": 2.85,
+      "previous_df": 1.25,
+      "growth": 1.28,
+      "mean_tfidf": 0.0047,
+      "in_taxonomy": true,
+      "maps_to": [
+        "Docker"
+      ]
+    },
+    {
+      "term": "python programming",
+      "recent_df": 19.23,
+      "previous_df": 15.03,
+      "growth": 0.28,
+      "mean_tfidf": 0.0181,
+      "in_taxonomy": true,
+      "maps_to": [
+        "Python"
+      ]
+    },
+    {
+      "term": "python proficiency",
+      "recent_df": 2.85,
+      "previous_df": 1.43,
+      "growth": 0.99,
+      "mean_tfidf": 0.0048,
+      "in_taxonomy": true,
+      "maps_to": [
+        "Python"
+      ]
+    },
+    {
+      "term": "llmops",
+      "recent_df": 3.56,
+      "previous_df": 1.97,
+      "growth": 0.81,
+      "mean_tfidf": 0.0058,
+      "in_taxonomy": true,
+      "maps_to": [
+        "LLMOps"
+      ]
+    },
+    {
+      "term": "airflow required",
+      "recent_df": 1.07,
+      "previous_df": 0.36,
+      "growth": 1.99,
+      "mean_tfidf": 0.0022,
+      "in_taxonomy": true,
+      "maps_to": [
+        "Apache Airflow"
+      ]
+    },
+    {
+      "term": "evals",
+      "recent_df": 2.76,
+      "previous_df": 1.43,
+      "growth": 0.93,
+      "mean_tfidf": 0.0048,
+      "in_taxonomy": true,
+      "maps_to": [
+        "LLM Evaluation"
+      ]
+    },
+    {
+      "term": "proficiency numpy",
+      "recent_df": 1.07,
+      "previous_df": 0.36,
+      "growth": 1.99,
+      "mean_tfidf": 0.0022,
+      "in_taxonomy": true,
+      "maps_to": [
+        "NumPy"
+      ]
+    },
+    {
+      "term": "information security",
+      "recent_df": 2.14,
+      "previous_df": 1.07,
+      "growth": 0.99,
+      "mean_tfidf": 0.0043,
+      "in_taxonomy": true,
+      "maps_to": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "term": "proficiency linux",
+      "recent_df": 1.16,
+      "previous_df": 0.45,
+      "growth": 1.59,
+      "mean_tfidf": 0.0026,
+      "in_taxonomy": true,
+      "maps_to": [
+        "Linux"
+      ]
+    },
+    {
+      "term": "datadog",
+      "recent_df": 1.6,
+      "previous_df": 0.72,
+      "growth": 1.24,
+      "mean_tfidf": 0.0033,
+      "in_taxonomy": true,
+      "maps_to": [
+        "Observability"
+      ]
+    },
+    {
+      "term": "flink",
+      "recent_df": 1.07,
+      "previous_df": 0.36,
+      "growth": 1.99,
+      "mean_tfidf": 0.002,
+      "in_taxonomy": true,
+      "maps_to": [
+        "Apache Flink"
+      ]
+    },
+    {
+      "term": "apache flink",
+      "recent_df": 1.07,
+      "previous_df": 0.36,
+      "growth": 1.99,
+      "mean_tfidf": 0.002,
+      "in_taxonomy": true,
+      "maps_to": [
+        "Apache Flink"
+      ]
+    },
+    {
+      "term": "python programming proficiency",
+      "recent_df": 1.07,
+      "previous_df": 0.36,
+      "growth": 1.99,
+      "mean_tfidf": 0.002,
+      "in_taxonomy": true,
+      "maps_to": [
+        "Python"
+      ]
+    },
+    {
+      "term": "understanding python programming",
+      "recent_df": 2.14,
+      "previous_df": 1.07,
+      "growth": 0.99,
+      "mean_tfidf": 0.0039,
+      "in_taxonomy": true,
+      "maps_to": [
+        "Python"
+      ]
+    },
+    {
+      "term": "containerization docker required",
+      "recent_df": 1.07,
+      "previous_df": 0.36,
+      "growth": 1.99,
+      "mean_tfidf": 0.0018,
+      "in_taxonomy": true,
+      "maps_to": [
+        "Docker"
+      ]
+    },
+    {
+      "term": "network security",
+      "recent_df": 4.01,
+      "previous_df": 2.59,
+      "growth": 0.54,
+      "mean_tfidf": 0.0066,
+      "in_taxonomy": true,
+      "maps_to": [
+        "Network Security"
+      ]
+    },
+    {
+      "term": "excellent cross-functional collaboration",
+      "recent_df": 3.74,
+      "previous_df": 2.33,
+      "growth": 0.61,
+      "mean_tfidf": 0.0058,
+      "in_taxonomy": true,
+      "maps_to": [
+        "Collaboration"
+      ]
+    },
+    {
+      "term": "excellent cross-functional",
+      "recent_df": 3.74,
+      "previous_df": 2.33,
+      "growth": 0.61,
+      "mean_tfidf": 0.0058,
+      "in_taxonomy": true,
+      "maps_to": [
+        "Collaboration"
+      ]
+    },
+    {
+      "term": "guardrails",
+      "recent_df": 1.42,
+      "previous_df": 0.63,
+      "growth": 1.28,
+      "mean_tfidf": 0.0027,
+      "in_taxonomy": true,
+      "maps_to": [
+        "LLM Evaluation"
+      ]
+    },
+    {
+      "term": "evals guardrails",
+      "recent_df": 1.42,
+      "previous_df": 0.63,
+      "growth": 1.28,
+      "mean_tfidf": 0.0027,
+      "in_taxonomy": true,
+      "maps_to": [
+        "LLM Evaluation"
+      ]
+    }
+  ]
+}
